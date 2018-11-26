@@ -1,0 +1,1 @@
+Link tutorial to heal error: https://github.com/JeremyEnglert/JointsWP/issues/317
